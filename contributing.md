@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/HImBP6PfXnQwLUGif">
+  <a href="https://share.google/q3ulNFWjuO7jQxiSs">
     <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20FREE%20DEBRID-BF360C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF7043" alt="Download Free Debrid" />
   </a>
 </div>
@@ -206,7 +206,7 @@ Resolve a host link and start watching.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/HImBP6PfXnQwLUGif">
+  <a href="https://share.google/q3ulNFWjuO7jQxiSs">
     <img src="https://img.shields.io/badge/🚀%20GET%20FREE%20DEBRID-BF360C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF7043" alt="Get Free Debrid" />
   </a>
 </div>
@@ -328,7 +328,7 @@ The bridge itself is legal. You are responsible for the content you access.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/HImBP6PfXnQwLUGif">
+  <a href="https://share.google/q3ulNFWjuO7jQxiSs">
     <img src="https://img.shields.io/badge/⬇️%20START%20FREE%20SETUP-BF360C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FF7043" alt="Start Free Setup" />
   </a>
 </div>
